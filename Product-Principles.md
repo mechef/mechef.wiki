@@ -1,1 +1,1 @@
-Our mission is to empower individuals to sell food and drinks from anywhere! 
+**_Our mission is to empower individuals to sell food and drinks from anywhere!_**
