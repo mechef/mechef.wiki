@@ -2,9 +2,9 @@
 
 * We need to have user ID for various reasons, such as tracking, communication, analysis, customer support, logging, 3rd part SDK integration etc.
 
-2. As a **chef**, I want to have a profile so I can enter the information I want my buyers to see.
+### 2. As a **chef**, I want to have a profile so I can enter the information I want my buyers to see.
 
-
+* The profile section is for merchants to present who they are, and the story behind why they are passionate about selling food. It also creates a section for merchant to invest time into this product.
 
 3. As a **chef**, I want to update item image so I can present the food/drinks I make beautifully.
 
