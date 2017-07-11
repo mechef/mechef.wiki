@@ -1,6 +1,11 @@
 1. Login/Logout/Password Reset
 
+We need to have user IDs for various purposes:
+* 
+
 2. As a **chef**, I want to have a profile so I can enter the information I want my buyers to see.
+
+
 
 3. As a **chef**, I want to update item image so I can present the food/drinks I make beautifully.
 
