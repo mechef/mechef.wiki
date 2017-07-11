@@ -1,7 +1,6 @@
 1. Login/Logout/Password Reset
 
-We need to have user IDs for various purposes:
-* 
+* We need to have user ID for various reasons, such as tracking, communication, analysis, customer support, logging, 3rd part SDK integration etc.
 
 2. As a **chef**, I want to have a profile so I can enter the information I want my buyers to see.
 
