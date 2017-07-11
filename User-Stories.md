@@ -29,14 +29,23 @@
 
 ### 8. As a **chef**, I want to have in-app messages so I can communicate with my buyers easily.
 
+* Delighter feature, goal is to enable merchant and buyer to communicate. Email or SMS are alternatives.
+
+### 9. As a **chef**, I want to have payment method selection so I can decide what kind of payment I accept.
+
+* We are not providing logistics services for now, so offering convenience for merchants to receive payment is very important. Also, there are cases that merchant will mail the items to buyer, not having various payment methods will be a show blocker for merchants.
+
+
+### 10. As a **chef**, I want to have delivery options so I can let my buyer know how they can receive their orders.
+
+* For the first phase, we are going to offer 3 delivery methods for merchants - Meet-up, Post and Pickup by Buyer.
+
+### 11. As a **chef**, I want to have item reviews so I know what my buyers think about the food I make.
+
+* It is extremely important that we keep on motivating the merchants with what our product can offer. Filtering the review and rating, showing them with selective ones is one crucial component for the motivation effort.
+
+### 12. As a **chef**, I want to have location availability option so I can let me buyer know where and when I can meet up with them to deliver the order.
+
 * 
-
-9. As a **chef**, I want to have payment method selection so I can decide what kind of payment I accept.
-
-10. As a **chef**, I want to have delivery options so I can let my buyer know how they can receive their orders.
-
-11. As a **chef**, I want to have item reviews so I know what my buyers think about the food I make.
-
-12. As a **chef**, I want to have location availability option so I can let me buyer know where and when I can meet up with them to deliver the order.
 
 13. As a **chef**, I want to have a price calculator so I can simply input my ingredient cost and hourly cost to come up with the unit price of my item.
