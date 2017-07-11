@@ -6,11 +6,18 @@
 
 * The profile section is for merchants to present who they are, and the story behind why they are passionate about selling food. It also creates a section for merchant to invest time into this product.
 
-3. As a **chef**, I want to update item image so I can present the food/drinks I make beautifully.
+### 3. As a **chef**, I want to update item image so I can present the food/drinks I make beautifully.
 
-4. As a **chef**, I want to manage my inventory so I can easily edit my menu.
+* Having attractive images is crucial for merchants to build up the menu, and present them to buyers. Many commercial services such as Airbnb and UberEats have proven how important high resolution images are to increase buyer conversion.
 
-5. As a **chef**, I want smart-fill for food and ingredients names so I can have a reference on naming them.
+### 4. As a **chef**, I want to manage my inventory so I can easily edit my menu.
+
+* For a merchant backend system, not having an inventory management system would be frustrating. 
+
+### 5. As a **chef**, I want smart-fill for food and ingredients names so I can have a reference on naming them.
+
+* This feature would be a delighter. It can save merchants from expensing cognitive resources to complete an action that is core to our product's journey goal.
+
 
 6. As a **chef**, I want to have push notification on smart-phone so I can know as soon as I received an order.
 
