@@ -44,8 +44,10 @@
 
 * It is extremely important that we keep on motivating the merchants with what our product can offer. Filtering the review and rating, showing them with selective ones is one crucial component for the motivation effort.
 
-### 12. As a **chef**, I want to have location availability option so I can let me buyer know where and when I can meet up with them to deliver the order.
+### 12. As a **chef**, I want to have location availability option so I can let my buyer know where and when I can meet up with them to deliver the order.
 
-* 
+* Merchant wants to provide information to buyers about their available location for meet-up deliveries.
 
-13. As a **chef**, I want to have a price calculator so I can simply input my ingredient cost and hourly cost to come up with the unit price of my item.
+### 13. As a **chef**, I want to have a price calculator so I can simply input my ingredient cost and hourly cost to come up with the unit price of my item.
+
+* Our target audience are merchants that might not have experience on selling what they make. It will be a delighter to simply generate the suggested price based on the cost of ingredients and labour. 
