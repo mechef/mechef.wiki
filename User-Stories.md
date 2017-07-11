@@ -1,4 +1,4 @@
-1. Login/Logout/Password Reset
+### 1. Login/Logout/Password Reset
 
 * We need to have user ID for various reasons, such as tracking, communication, analysis, customer support, logging, 3rd part SDK integration etc.
 
