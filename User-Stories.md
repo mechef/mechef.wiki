@@ -19,11 +19,17 @@
 * This feature would be a delighter. It can save merchants from expensing cognitive resources to complete an action that is core to our product's journey goal.
 
 
-6. As a **chef**, I want to have push notification on smart-phone so I can know as soon as I received an order.
+### 6. As a **chef**, I want to have push notification on smart-phone so I can know as soon as I received an order.
 
-7. As a **chef**, I want to have reservation orders so I can control my cooking schedule and ingredients quantity.
+* This would be a delighter feature too, given that we provide a mobile application. This can also be replaced by email or SMS notification, as the goal is to let merchants know as soon as a buyer placed an order.
 
-8. As a **chef**, I want to have in-app messages so I can communicate with my buyers easily.
+### 7. As a **chef**, I want to have reservation orders so I can control my cooking schedule and ingredients quantity.
+
+* For now, we are minimising the service scope as to NOT provide logistics solutions to merchants. With this, it is important that we provide a reservation feature so merchants can set the order buffers according to their availability.
+
+### 8. As a **chef**, I want to have in-app messages so I can communicate with my buyers easily.
+
+* 
 
 9. As a **chef**, I want to have payment method selection so I can decide what kind of payment I accept.
 
