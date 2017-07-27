@@ -52,4 +52,4 @@
 
 * Our target audience are merchants that might not have experience on selling what they make. It will be a delighter to simply generate the suggested price based on the cost of ingredients and labour. 
 
-### 14. Support enUS and jaJP locale
+### 14. Support enUS and jpJP locale
