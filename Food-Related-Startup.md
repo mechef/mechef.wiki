@@ -38,6 +38,9 @@
 # In Malaysia
 ### Home Taste [https://www.hometaste.com.my](https://www.hometaste.com.my/about-us-hometaste/)
 - Exactly the same model with us
+- Start Jan 2017
+- First seed fund May 2017 for 25k
+  - https://www.techinasia.com/companies/hometaste
 https://www.hometaste.com.my/about-us-hometaste/
 
 # Other Resource
