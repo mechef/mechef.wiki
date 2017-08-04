@@ -35,6 +35,10 @@
 - People pay when they take something from the refrigerator (seems just put into the box)
 - Periodically refill the refrigerator
 
+# In Malaysia
+### Home Taste [https://www.hometaste.com.my](https://www.hometaste.com.my/about-us-hometaste/)
+- Exactly the same model with us
+https://www.hometaste.com.my/about-us-hometaste/
 
 # Other Resource
 100 Food Start up in US - http://willfu.jp/willfulab-3/food_startup/
