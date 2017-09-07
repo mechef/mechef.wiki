@@ -53,3 +53,9 @@
 * Our target audience are merchants that might not have experience on selling what they make. It will be a delighter to simply generate the suggested price based on the cost of ingredients and labour. 
 
 ### 14. Support enUS and jpJP locale
+
+### 15. As a **chef**, I want to login/signup with Facebook and Twitter, so I don't need to go through a longer registration process
+
+### 16. As a **chef**, I want to be able to receive system message from MeChef.
+
+### 17. As a **chef**, I want to be able to edit status of the orders.
