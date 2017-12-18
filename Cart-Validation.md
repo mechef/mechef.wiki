@@ -1,13 +1,17 @@
 ### Amount Related
-1. When order amount > inventory amount
+
+#### When order amount > inventory amount
 Error message: Sorry your order amount exceeds currently available amount. Please adjust your order amount.
 
-2. When order amount > maximum allowed amount
+#### When order amount > maximum allowed amount
+
 Error message: Sorry your order exceeds the maximum allowed amount. Please adjust your order amount.
 
-3. When price changed
+#### When price changed
+
 Error message: Sorry menu price is changed. Please review your order again before proceeding.
 
 ### Menu availability Related
-1. When menu become inactive
+#### When menu become inactive
+
 Error message: Sorry one of the menus are no longer available. Please review your order and remove unavailable menu.
