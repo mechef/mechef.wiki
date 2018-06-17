@@ -16,3 +16,5 @@ Error message: One of the menus are out of stock. Please review your order or co
 #### When price changed after adding the item to cart.
 Error message: Manu price has changed. Please review your order again before proceeding.
 
+#### When price changed after adding the item to cart.
+Error message: Menu detail is changed. Please review your order again before proceeding.
